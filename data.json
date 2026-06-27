@@ -1,0 +1,607 @@
+{
+  "places": [
+    {
+      "id": "1",
+      "category": {
+        "uk": "Пам'ятки",
+        "en": "Landmarks",
+        "pl": "Zabytki"
+      },
+      "name": {
+        "uk": "Самбірська Ратуша",
+        "en": "Sambir City Hall",
+        "pl": "Ratusz w Samborze"
+      },
+      "description": {
+        "uk": "Самбірська ратуша — пам'ятка архітектури XVI–XIX століть у центрі міста на площі Ринок. Збудована в стилі ренесансу, вона є символом Самбора. Вежа ратуші прикрашена годинником роботи празького майстра та панорамно відкриває вигляд на старе місто.",
+        "en": "Sambir City Hall is an architectural monument of the 16th-19th centuries in the center of the city on Market Square. Built in Renaissance style, it is a symbol of Sambir. The hall's tower is decorated with a clock made by a Prague master and offers a panoramic view of the old town.",
+        "pl": "Ratusz w Samborze to zabytek architektury z XVI-XIX wieku w centrum miasta na Rynku. Zbudowany w stylu renesansowym, jest symbolem Sambora. Wieża ratusza ozdobiona jest zegarem wykonanym przez praskiego mistrza i oferuje panoramiczny widok na stare miasto."
+      },
+      "image_url": "static/images/ratysha.jpg",
+      "lat": 49.51828230219147,
+      "lon": 23.19657471249664,
+      "working_hours": {
+        "uk": "09:00 - 18:00",
+        "en": "09:00 - 18:00",
+        "pl": "09:00 - 18:00"
+      },
+      "tags": {
+        "uk": ["гуляти", "центр", "архітектура", "історія", "вежа", "ратуша", "площа", "екскурсія"],
+        "en": ["walk", "center", "architecture", "history", "tower", "city hall", "square", "tour"],
+        "pl": ["spacer", "centrum", "architektura", "historia", "wieża", "ratusz", "plac", "wycieczka"]
+      },
+      "schedule": null,
+      "menu": null,
+      "booking_available": null
+    },
+    {
+      "id": "2",
+      "category": {
+        "uk": "Пам'ятки",
+        "en": "Landmarks",
+        "pl": "Zabytki"
+      },
+      "name": {
+        "uk": "Зал органної та камерної музики",
+        "en": "Organ and Chamber Music Hall",
+        "pl": "Sala Muzyki Organowej i Kameralnej"
+      },
+      "description": {
+        "uk": "Зал органної та камерної музики розташований у колишньому костелі. Це унікальне місце, де можна насолодитися класичною музикою. Орган має неймовірне звучання завдяки чудовій акустиці приміщення.",
+        "en": "The Organ and Chamber Music Hall is located in a former church. It is a unique place where you can enjoy classical music. The organ has an incredible sound thanks to the wonderful acoustics of the room.",
+        "pl": "Sala Muzyki Organowej i Kameralnej mieści się w dawnym kościele. To wyjątkowe miejsce, gdzie można delektować się muzyką klasyczną. Organy mają niesamowite brzmienie dzięki wspaniałej akustyce pomieszczenia."
+      },
+      "image_url": "static/images/zalor.jpg",
+      "lat": 49.51669372412322,
+      "lon": 23.196542802059614,
+      "working_hours": {
+        "uk": "10:00 - 19:00",
+        "en": "10:00 - 19:00",
+        "pl": "10:00 - 19:00"
+      },
+      "tags": {
+        "uk": ["музика", "орган", "костел", "концерт", "мистецтво", "класика", "культура"],
+        "en": ["music", "organ", "church", "concert", "art", "classical", "culture"],
+        "pl": ["muzyka", "organy", "kościół", "koncert", "sztuka", "klasyczna", "kultura"]
+      },
+      "schedule": null,
+      "menu": null,
+      "booking_available": null
+    },
+    {
+      "id": "3",
+      "category": {
+        "uk": "Ресторани та кафе",
+        "en": "Restaurants and Cafes",
+        "pl": "Restauracje i Kawiarnie"
+      },
+      "name": {
+        "uk": "Ресторан Palermo",
+        "en": "Palermo Restaurant",
+        "pl": "Restauracja Palermo"
+      },
+      "description": {
+        "uk": "Ресторан Palermo розташований на площі Ринок, у самому серці Самбора. Заклад пропонує широкий вибір страв середземноморської та української кухні в атмосфері затишного європейського ресторану.",
+        "en": "Palermo Restaurant is located on Market Square, in the heart of Sambir. The establishment offers a wide selection of Mediterranean and Ukrainian cuisine in the atmosphere of a cozy European restaurant.",
+        "pl": "Restauracja Palermo znajduje się na Rynku, w samym sercu Sambora. Lokal oferuje szeroki wybór dań kuchni śródziemnomorskiej i ukraińskiej w atmosferze przytulnej europejskiej restauracji."
+      },
+      "image_url": "static/images/palermo.jpeg",
+      "lat": 49.518663274904966,
+      "lon": 23.196038610652547,
+      "working_hours": {
+        "uk": "11:00 - 23:00",
+        "en": "11:00 - 23:00",
+        "pl": "11:00 - 23:00"
+      },
+      "phone": "+380688770783",
+      "tags": {
+        "uk": ["їсти", "піца", "піцу", "ресторан", "голодний", "вечеря", "обід", "суші", "кафе", "смачно"],
+        "en": ["eat", "pizza", "restaurant", "hungry", "dinner", "lunch", "sushi", "cafe", "tasty"],
+        "pl": ["jeść", "pizza", "restauracja", "głodny", "kolacja", "obiad", "sushi", "kawiarnia", "smaczne"]
+      },
+      "schedule": null,
+      "menu": [
+        {
+          "name": { "uk": "Піца Маргарита", "en": "Margherita Pizza", "pl": "Pizza Margherita" },
+          "price": { "uk": "180 грн", "en": "180 UAH", "pl": "180 UAH" }
+        },
+        {
+          "name": { "uk": "Паста Карбонара", "en": "Carbonara Pasta", "pl": "Makaron Carbonara" },
+          "price": { "uk": "220 грн", "en": "220 UAH", "pl": "220 UAH" }
+        },
+        {
+          "name": { "uk": "Український борщ", "en": "Ukrainian Borsch", "pl": "Ukraiński Barszcz" },
+          "price": { "uk": "150 грн", "en": "150 UAH", "pl": "150 UAH" }
+        }
+      ],
+      "booking_available": true
+    },
+    {
+      "id": "4",
+      "category": {
+        "uk": "Ресторани та кафе",
+        "en": "Restaurants and Cafes",
+        "pl": "Restauracje i Kawiarnie"
+      },
+      "name": {
+        "uk": "Sambeer PUB",
+        "en": "Sambeer PUB",
+        "pl": "Sambeer PUB"
+      },
+      "description": {
+        "uk": "Sambeer PUB — популярний паб у Самборі. Заклад відомий великим вибором крафтового та місцевого пива, затишною атмосферою та дружнім обслуговуванням.",
+        "en": "Sambeer PUB is a popular pub in Sambir. The establishment is known for its large selection of craft and local beer, cozy atmosphere, and friendly service.",
+        "pl": "Sambeer PUB to popularny pub w Samborze. Lokal słynie z dużego wyboru rzemieślniczego i lokalnego piwa, przytulnej atmosfery oraz miłej obsługi."
+      },
+      "image_url": "static/images/sambirpub.jpg",
+      "lat": 49.516465853694,
+      "lon": 23.199249810652407,
+      "working_hours": {
+        "uk": "12:00 - 23:30",
+        "en": "12:00 - 23:30",
+        "pl": "12:00 - 23:30"
+      },
+      "phone": "+380634445566",
+      "tags": {
+        "uk": ["пиво", "бургер", "паб", "випити", "відпочити", "м'ясо", "заклад", "друзі", "вечір"],
+        "en": ["beer", "burger", "pub", "drink", "relax", "meat", "establishment", "friends", "evening"],
+        "pl": ["piwo", "burger", "pub", "wypić", "odpocząć", "mięso", "lokal", "przyjaciele", "wieczór"]
+      },
+      "schedule": null,
+      "menu": [
+        {
+          "name": { "uk": "Крафтове пиво світле", "en": "Light Craft Beer", "pl": "Jasne Piwo Rzemieślnicze" },
+          "price": { "uk": "90 грн", "en": "90 UAH", "pl": "90 UAH" }
+        },
+        {
+          "name": { "uk": "Бургер з яловичиною", "en": "Beef Burger", "pl": "Burger z Wołowiną" },
+          "price": { "uk": "250 грн", "en": "250 UAH", "pl": "250 UAH" }
+        },
+        {
+          "name": { "uk": "Сирні палички", "en": "Cheese Sticks", "pl": "Paluszki Serowe" },
+          "price": { "uk": "140 грн", "en": "140 UAH", "pl": "140 UAH" }
+        }
+      ],
+      "booking_available": true
+    },
+    {
+      "id": "5",
+      "category": {
+        "uk": "Публічні послуги",
+        "en": "Public Services",
+        "pl": "Usługi Publiczne"
+      },
+      "name": {
+        "uk": "Залізнична станція Самбір",
+        "en": "Sambir Railway Station",
+        "pl": "Dworzec Kolejowy w Samborze"
+      },
+      "description": {
+        "uk": "Залізнична станція Самбір — один з найважливіших транспортних вузлів Львівської області. Будівля вокзалу є архітектурною пам'яткою XIX–XX століть.",
+        "en": "Sambir Railway Station is one of the most important transport hubs in the Lviv region. The station building is an architectural monument of the 19th-20th centuries.",
+        "pl": "Dworzec Kolejowy w Samborze to jeden z najważniejszych węzłów komunikacyjnych w obwodzie lwowskim. Budynek dworca jest zabytkiem architektury XIX-XX wieku."
+      },
+      "image_url": "static/images/zaliz.jpg",
+      "lat": 49.51705555504395,
+      "lon": 23.212190667692408,
+      "working_hours": {
+        "uk": "Цілодобово",
+        "en": "24/7",
+        "pl": "Całodobowo"
+      },
+      "tags": {
+        "uk": ["поїзд", "вокзал", "станція", "квитки", "їхати", "залізниця", "дорога", "потяг"],
+        "en": ["train", "station", "railway", "tickets", "travel", "road", "rail"],
+        "pl": ["pociąg", "dworzec", "stacja", "bilety", "jechać", "kolej", "droga"]
+      },
+      "schedule": {
+        "uk": ["Самбір — Львів: 06:45", "Самбір — Львів: 10:20", "Самбір — Стрий: 14:15", "Самбір — Ужгород: 18:30"],
+        "en": ["Sambir — Lviv: 06:45", "Sambir — Lviv: 10:20", "Sambir — Stryi: 14:15", "Sambir — Uzhhorod: 18:30"],
+        "pl": ["Sambor — Lwów: 06:45", "Sambor — Lwów: 10:20", "Sambor — Stryj: 14:15", "Sambor — Użhorod: 18:30"]
+      },
+      "menu": null,
+      "booking_available": null
+    },
+    {
+      "id": "6",
+      "category": {
+        "uk": "Публічні послуги",
+        "en": "Public Services",
+        "pl": "Usługi Publiczne"
+      },
+      "name": {
+        "uk": "Самбірська центральна районна лікарня",
+        "en": "Sambir Central District Hospital",
+        "pl": "Centralny Szpital Rejonowy w Samborze"
+      },
+      "description": {
+        "uk": "Самбірська центральна районна лікарня є головним медичним закладом району. Надає широкий спектр медичних послуг: стаціонарне та амбулаторне лікування, діагностику.",
+        "en": "Sambir Central District Hospital is the main medical facility in the district. It provides a wide range of medical services: inpatient and outpatient treatment, diagnostics.",
+        "pl": "Centralny Szpital Rejonowy w Samborze jest główną placówką medyczną w regionie. Świadczy szeroki zakres usług medycznych: leczenie stacjonarne i ambulatoryjne, diagnostykę."
+      },
+      "image_url": "static/images/hospital.jpg",
+      "lat": 49.510693731286125,
+      "lon": 23.197848141331225,
+      "working_hours": {
+        "uk": "Цілодобово",
+        "en": "24/7",
+        "pl": "Całodobowo"
+      },
+      "tags": {
+        "uk": ["лікарня", "лікуватись", "здоров'я", "допомога", "швидка", "лікар", "медицина"],
+        "en": ["hospital", "treatment", "health", "help", "ambulance", "doctor", "medicine"],
+        "pl": ["szpital", "leczyć się", "zdrowie", "pomoc", "pogotowie", "lekarz", "medycyna"]
+      },
+      "schedule": null,
+      "menu": null,
+      "booking_available": null
+    },
+    {
+      "id": "7",
+      "category": {
+        "uk": "Освіта",
+        "en": "Education",
+        "pl": "Edukacja"
+      },
+      "type": "education",
+      "name": {
+        "uk": "Самбірський фаховий медичний коледж",
+        "en": "Sambir Professional Medical College",
+        "pl": "Profesjonalne Kolegium Medyczne w Samborze"
+      },
+      "description": {
+        "uk": "Один з найстаріших медичних навчальних закладів Львівщини, який готує висококваліфікованих медичних сестер та фельдшерів.",
+        "en": "One of the oldest medical educational institutions in the Lviv region, preparing highly qualified nurses and paramedics.",
+        "pl": "Jedna z najstarszych medycznych instytucji edukacyjnych w obwodzie lwowskim, przygotowująca wysoko wykwalifikowane pielęgniarki i ratowników medycznych."
+      },
+      "image_url": "static/images/med.jpg",
+      "lat": 49.51764280847134,
+      "lon": 23.193594439487384,
+      "working_hours": {
+        "uk": "08:30 - 17:00",
+        "en": "08:30 - 17:00",
+        "pl": "08:30 - 17:00"
+      },
+      "phone": "+380323633145",
+      "tags": {
+        "uk": ["навчання", "коледж", "студент", "освіта", "вступ", "медицина", "медсестра"],
+        "en": ["study", "college", "student", "education", "admission", "medicine", "nurse"],
+        "pl": ["nauka", "kolegium", "student", "edukacja", "wstęp", "medycyna", "pielęgniarka"]
+      },
+      "schedule": null,
+      "menu": null,
+      "booking_available": null
+    },
+    {
+      "id": "8",
+      "category": {
+        "uk": "Освіта",
+        "en": "Education",
+        "pl": "Edukacja"
+      },
+      "type": "education",
+      "name": {
+        "uk": "Самбірський фаховий педагогічний коледж",
+        "en": "Sambir Professional Pedagogical College",
+        "pl": "Profesjonalne Kolegium Pedagogiczne w Samborze"
+      },
+      "description": {
+        "uk": "Навчальний заклад з глибокими традиціями, що випускає вчителів початкових класів, вихователів та фахівців з інформатики.",
+        "en": "An educational institution with deep traditions, producing primary school teachers, educators, and computer science specialists.",
+        "pl": "Instytucja edukacyjna z głębokimi tradycjami, kształcąca nauczycieli szkół podstawowych, wychowawców i specjalistów informatyki."
+      },
+      "image_url": "static/images/ped.jpg",
+      "lat": 49.52233843942738,
+      "lon": 23.19886236856627,
+      "working_hours": {
+        "uk": "08:00 - 16:30",
+        "en": "08:00 - 16:30",
+        "pl": "08:00 - 16:30"
+      },
+      "phone": "+380323632299",
+      "tags": {
+        "uk": ["навчання", "коледж", "студент", "освіта", "вступ", "педагог", "вчитель"],
+        "en": ["study", "college", "student", "education", "admission", "pedagogue", "teacher"],
+        "pl": ["nauka", "kolegium", "student", "edukacja", "wstęp", "pedagog", "nauczyciel"]
+      },
+      "schedule": null,
+      "menu": null,
+      "booking_available": null
+    },
+    {
+      "id": "9",
+      "category": {
+        "uk": "Освіта",
+        "en": "Education",
+        "pl": "Edukacja"
+      },
+      "type": "education",
+      "name": {
+        "uk": "Самбірський фаховий коледж економіки та інформаційних технологій",
+        "en": "Sambir Professional College of Economics and Information Technologies",
+        "pl": "Profesjonalne Kolegium Ekonomii i Technologii Informatycznych w Samborze"
+      },
+      "description": {
+        "uk": "Є сучасним державним закладом освіти на Львівщині. Коледж пропонує затребувані спеціальності в галузях ІТ, кібербезпеки, менеджменту, туризму, а також професійно-технічне навчання. Завдяки власній інфраструктурі та практичній підготовці випускники стають конкурентоспроможними фахівцями на ринку праці.",
+        "en": "A modern state educational institution in the Lviv region. The college offers in-demand specialties in IT, cybersecurity, management, tourism, and vocational training. Thanks to its own infrastructure and practical training, graduates become competitive specialists in the labor market.",
+        "pl": "Nowoczesna państwowa instytucja edukacyjna w obwodzie lwowskim. Kolegium oferuje popularne specjalności z zakresu IT, cyberbezpieczeństwa, zarządzania, turystyki oraz kształcenia zawodowego. Dzięki własnej infrastrukturze i praktycznemu szkoleniu absolwenci stają się konkurencyjnymi specjalistami na rynku pracy."
+      },
+      "image_url": "static/images/saceit.jpg",
+      "lat": 49.52672469460749,
+      "lon": 23.20214477812971,
+      "working_hours": {
+        "uk": "08:30 - 18:00",
+        "en": "08:30 - 18:00",
+        "pl": "08:30 - 18:00"
+      },
+      "phone": "+380323634567",
+      "tags": {
+        "uk": ["навчання", "коледж", "студент", "освіта", "вступ", "економіка", "програміст", "іт"],
+        "en": ["study", "college", "student", "education", "admission", "economics", "programmer", "it"],
+        "pl": ["nauka", "kolegium", "student", "edukacja", "wstęp", "ekonomia", "programista", "it"]
+      },
+      "schedule": null,
+      "menu": null,
+      "booking_available": null
+    },
+    {
+      "id": "10",
+      "category": {
+        "uk": "Освіта",
+        "en": "Education",
+        "pl": "Edukacja"
+      },
+      "type": "education",
+      "name": {
+        "uk": "Ліцей імені Андрія Чайковського",
+        "en": "Andriy Chaikovsky Lyceum",
+        "pl": "Liceum im. Andrija Czajkowskiego"
+      },
+      "description": {
+        "uk": "Один з найпрестижніших загальноосвітніх навчальних закладів міста, названий на честь відомого українського письменника та громадського діяча.",
+        "en": "One of the most prestigious comprehensive educational institutions in the city, named after the famous Ukrainian writer and public figure.",
+        "pl": "Jedna z najbardziej prestiżowych ogólnokształcących instytucji edukacyjnych w mieście, nazwana na cześć słynnego ukraińskiego pisarza i działacza społecznego."
+      },
+      "image_url": "static/images/school.JPG",
+      "lat": 49.52016579980288,
+      "lon": 23.197164208136925,
+      "working_hours": {
+        "uk": "08:00 - 16:00",
+        "en": "08:00 - 16:00",
+        "pl": "08:00 - 16:00"
+      },
+      "phone": "+380323631122",
+      "tags": {
+        "uk": ["навчання", "ліцей", "школа", "освіта", "вступ", "учень", "клас"],
+        "en": ["study", "lyceum", "school", "education", "admission", "pupil", "class"],
+        "pl": ["nauka", "liceum", "szkoła", "edukacja", "wstęp", "uczeń", "klasa"]
+      },
+      "schedule": null,
+      "menu": null,
+      "booking_available": null
+    }
+  ],
+  "events": [
+    {
+      "id": "e1",
+      "title": {
+        "uk": "Концерт органної музики",
+        "en": "Organ Music Concert",
+        "pl": "Koncert Muzyki Organowej"
+      },
+      "date": "2026-06-25T18:00:00",
+      "datetime": "2026-06-25 18:00",
+      "description": {
+        "uk": "Запрошуємо на вечір класичної музики у виконанні відомих майстрів. У програмі твори Баха, Моцарта та сучасних композиторів.",
+        "en": "We invite you to an evening of classical music performed by renowned masters. The program includes works by Bach, Mozart, and contemporary composers.",
+        "pl": "Zapraszamy na wieczór muzyki klasycznej w wykonaniu uznanych mistrzów. W programie utwory Bacha, Mozarta i współczesnych kompozytorów."
+      },
+      "venue_id": "2"
+    },
+    {
+      "id": "e2",
+      "title": {
+        "uk": "Мистецька виставка 'Барви Самбора'",
+        "en": "Art Exhibition 'Colors of Sambir'",
+        "pl": "Wystawa Sztuki 'Barwy Sambora'"
+      },
+      "date": "2026-07-01T12:00:00",
+      "datetime": "2026-07-01 12:00",
+      "description": {
+        "uk": "Виставка робіт місцевих художників, що відображають красу та історію нашого міста.",
+        "en": "An exhibition of works by local artists reflecting the beauty and history of our city.",
+        "pl": "Wystawa prac lokalnych artystów odzwierciedlająca piękno i historię naszego miasta."
+      },
+      "venue_id": "1"
+    },
+    {
+      "id": "e3",
+      "title": {
+        "uk": "Дегустація нового меню",
+        "en": "New Menu Tasting",
+        "pl": "Degustacja Nowego Menu"
+      },
+      "date": "2026-06-28T19:00:00",
+      "datetime": "2026-06-28 19:00",
+      "description": {
+        "uk": "Ексклюзивна дегустація нових авторських страв від шеф-кухаря з живим музичним супроводом.",
+        "en": "Exclusive tasting of new signature dishes from the chef with live music accompaniment.",
+        "pl": "Ekskluzywna degustacja nowych autorskich dań od szefa kuchni przy akompaniamencie muzyki na żywo."
+      },
+      "venue_id": "3"
+    }
+  ],
+  "routes": [
+    {
+      "id": "r1",
+      "title": {
+        "uk": "Історичний Самбір за 2 години",
+        "en": "Historical Sambir in 2 Hours",
+        "pl": "Historyczny Sambor w 2 Godziny"
+      },
+      "description": {
+        "uk": "Короткий пішохідний маршрут найвизначнішими історичними місцями центральної частини Самбора.",
+        "en": "A short walking route through the most significant historical places of the central part of Sambir.",
+        "pl": "Krótka trasa piesza po najważniejszych historycznych miejscach centralnej części Sambora."
+      },
+      "checkpoints": [
+        {
+          "place_id": "5",
+          "order": 1,
+          "task": {
+            "uk": "Почніть свій шлях від історичної будівлі залізничного вокзалу. Зверніть увагу на його архітектуру.",
+            "en": "Start your journey from the historical building of the railway station. Pay attention to its architecture.",
+            "pl": "Rozpocznij swoją podróż od zabytkowego budynku dworca kolejowego. Zwróć uwagę na jego architekturę."
+          },
+          "secret_fact": {
+            "uk": "Перша будівля вокзалу була зведена ще за часів Австро-Угорської імперії у 1872 році разом з прокладанням Дністрянської залізниці.",
+            "en": "The first station building was erected during the Austro-Hungarian Empire in 1872 along with the construction of the Dniester Railway.",
+            "pl": "Pierwszy budynek dworca został wzniesiony jeszcze w czasach Cesarstwa Austro-Węgierskiego w 1872 roku wraz z budową Kolei Dniestrzańskiej."
+          }
+        },
+        {
+          "place_id": "1",
+          "order": 2,
+          "task": {
+            "uk": "Пройдіть до площі Ринок та знайдіть Самбірську Ратушу. За можливості підніміться на вежу.",
+            "en": "Walk to Market Square and find the Sambir City Hall. If possible, climb the tower.",
+            "pl": "Przejdź na Rynek i znajdź Ratusz w Samborze. Jeśli to możliwe, wejdź na wieżę."
+          },
+          "secret_fact": {
+            "uk": "Сучасна будівля ратуші була збудована у 1668 році, а її вежу прикрашає старовинний годинник, придбаний у Празі понад століття тому.",
+            "en": "The modern city hall building was built in 1668, and its tower is decorated with an ancient clock purchased in Prague over a century ago.",
+            "pl": "Współczesny budynek ratusza został zbudowany w 1668 roku, a jego wieżę zdobi starożytny zegar zakupiony w Pradze ponad wiek temu."
+          }
+        },
+        {
+          "place_id": "2",
+          "order": 3,
+          "task": {
+            "uk": "Відвідайте Зал органної музики та насолодіться тишею або класичною музикою.",
+            "en": "Visit the Organ Music Hall and enjoy the silence or classical music.",
+            "pl": "Odwiedź Salę Muzyki Organowej i ciesz się ciszą lub muzyką klasyczną."
+          },
+          "secret_fact": {
+            "uk": "Зал облаштовано у приміщенні колишнього костелу Успіння Пресвятої Богородиці, збудованого у стилі бароко та класицизму.",
+            "en": "The hall is set up in the premises of the former Church of the Assumption of the Blessed Virgin Mary, built in Baroque and Classicism styles.",
+            "pl": "Sala mieści się w dawnym Kościele Wniebowzięcia Najświętszej Maryi Panny, zbudowanym w stylach baroku i klasycyzmu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "title": {
+        "uk": "Смачний тур міста",
+        "en": "Tasty City Tour",
+        "pl": "Smaczna Trasa Miejska"
+      },
+      "description": {
+        "uk": "Маршрут для тих, хто хоче познайомитися з гастрономічною культурою міста Самбір.",
+        "en": "A route for those who want to get acquainted with the gastronomic culture of Sambir.",
+        "pl": "Trasa dla tych, którzy chcą poznać kulturę gastronomiczną Sambora."
+      },
+      "checkpoints": [
+        {
+          "place_id": "3",
+          "order": 1,
+          "task": {
+            "uk": "Скуштуйте справжню італійську піцу чи пасту в серці Самбора.",
+            "en": "Taste authentic Italian pizza or pasta in the heart of Sambir.",
+            "pl": "Skosztuj prawdziwej włoskiej pizzy lub makaronu w samym sercu Sambora."
+          },
+          "secret_fact": {
+            "uk": "Будівля, в якій нині розташований ресторан, є частиною історичної кам'яниці площі Ринок, що зберегла планування ще з часів Середньовіччя.",
+            "en": "The building where the restaurant is now located is part of an historical stone house on Market Square that has preserved its layout since the Middle Ages.",
+            "pl": "Budynek, w którym obecnie znajduje się restauracja, jest częścią zabytkowej kamienicy na Rynku, która zachowała swój układ od średniowiecza."
+          }
+        },
+        {
+          "place_id": "4",
+          "order": 2,
+          "task": {
+            "uk": "Скуштуйте крафтове пиво та фірмові бургери у місцевому пабі.",
+            "en": "Taste craft beer and signature burgers at the local pub.",
+            "pl": "Spróbuj rzemieślniczego piwa i firmowych burgerów w lokalnym pubie."
+          },
+          "secret_fact": {
+            "uk": "Самбір здавна славився своїми броварнями. Вважається, що пивоварні традиції міста заклали ще ремісничі цехи у XVI столітті.",
+            "en": "Sambir has long been famous for its breweries. It is believed that the brewing traditions of the city were laid by craft guilds in the 16th century.",
+            "pl": "Sambor od dawna słynie z browarów. Uważa się, że tradycje piwowarskie miasta zapoczątkowały jeszcze cechy rzemieślnicze w XVI wieku."
+          }
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "title": {
+        "uk": "Освітній тур Самбором",
+        "en": "Educational Tour of Sambir",
+        "pl": "Edukacyjna Trasa po Samborze"
+      },
+      "description": {
+        "uk": "Пішохідна екскурсія головними освітніми закладами міста. Ідеально підходить для абітурієнтів та студентів.",
+        "en": "A walking tour of the city's main educational institutions. Perfect for prospective and current students.",
+        "pl": "Piesza wycieczka po głównych placówkach edukacyjnych miasta. Idealna dla kandydatów na studia i studentów."
+      },
+      "checkpoints": [
+        {
+          "place_id": "10",
+          "order": 1,
+          "task": {
+            "uk": "Почніть маршрут з огляду архітектури Самбірського ліцею імені Андрія Чайковського.",
+            "en": "Start your route by examining the architecture of the Andriy Chaikovsky Sambir Lyceum.",
+            "pl": "Rozpocznij trasę od obejrzenia architektury Liceum w Samborze im. Andrija Czajkowskiego."
+          },
+          "secret_fact": {
+            "uk": "Будівля ліцею зберігає архітектурні риси початку XX століття, а сам заклад носить ім'я видатного письменника, який тривалий час жив у Самборі.",
+            "en": "The lyceum building retains the architectural features of the early 20th century, and the institution itself bears the name of an outstanding writer who lived in Sambir for a long time.",
+            "pl": "Budynek liceum zachowuje cechy architektoniczne z początku XX wieku, a sama placówka nosi imię wybitnego pisarza, który przez długi czas mieszkał w Samborze."
+          }
+        },
+        {
+          "place_id": "8",
+          "order": 2,
+          "task": {
+            "uk": "Рушайте до Педагогічного коледжу, щоб дізнатися більше про підготовку майбутніх вчителів.",
+            "en": "Head to the Pedagogical College to learn more about the training of future teachers.",
+            "pl": "Udaj się do Kolegium Pedagogicznego, aby dowiedzieć się więcej o przygotowaniu przyszłych nauczycieli."
+          },
+          "secret_fact": {
+            "uk": "Коледж заснований у 1939 році і з того часу підготував тисячі викладачів для всієї Західної України.",
+            "en": "The college was founded in 1939 and since then has trained thousands of teachers for the whole of Western Ukraine.",
+            "pl": "Kolegium zostało założone w 1939 roku i od tego czasu wykształciło tysiące nauczycieli dla całej zachodniej Ukrainy."
+          }
+        },
+        {
+          "place_id": "7",
+          "order": 3,
+          "task": {
+            "uk": "Відвідайте Медичний коледж, розташований неподалік від центру міста.",
+            "en": "Visit the Medical College located near the city center.",
+            "pl": "Odwiedź Kolegium Medyczne znajdujące się niedaleko centrum miasta."
+          },
+          "secret_fact": {
+            "uk": "Медична школа була відкрита у Самборі ще під час Другої світової війни, у 1941 році, для термінової підготовки медсестер.",
+            "en": "A medical school was opened in Sambir during the Second World War, in 1941, for the urgent training of nurses.",
+            "pl": "Szkoła medyczza została otwarta w Samborze jeszcze podczas II wojny światowej, w 1941 roku, w celu pilnego szkolenia pielęgniarek."
+          }
+        },
+        {
+          "place_id": "9",
+          "order": 4,
+          "task": {
+            "uk": "Завершіть тур біля Самбірського фахового коледжу економіки та інформаційних технологій.",
+            "en": "Complete the tour near the Sambir Professional College of Economics and Information Technologies.",
+            "pl": "Zakończ wycieczkę przy Profesjonalnym Kolegium Ekonomii i Technologii Informatycznych w Samborze."
+          },
+          "secret_fact": {
+            "uk": "Цей навчальний заклад веде свою історію від статистичного технікуму, який першим в регіоні почав навчати роботі з електронно-обчислювальними машинами.",
+            "en": "This educational institution traces its history to the statistical technical school, which was the first in the region to start teaching how to work with electronic computing machines.",
+            "pl": "Ta instytucja edukacyjna wywodzi swoją historię od technikum statystycznego, które jako pierwsze w regionie rozpoczęło nauczanie pracy na elektronicznych maszynach liczących."
+          }
+        }
+      ]
+    }
+  ]
+}
